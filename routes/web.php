@@ -7,3 +7,7 @@ Route::get('/', function () {
 });
 
 Route::get('events/create', \App\Livewire\EventCreate::class)->name('events.create');
+
+Route::get('/homepage', function () {
+    return view('homepage');
+});

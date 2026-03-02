@@ -11,12 +11,12 @@
     <link rel="icon" href="{{ asset('images/favicon.png') }}" type="image/svg+xml">
     <link rel="apple-touch-icon" href="{{ asset('images/apple-touch-icon.png') }}">
 
-    <script type="text/javascript" src="https://app.sandbox.midtrans.com/snap/snap.js"
-        data-client-key="{{ env('MIDTRANS_CLIENT_KEY') }}"></script>
+    {{-- <script type="text/javascript" src="https://app.sandbox.midtrans.com/snap/snap.js"
+        data-client-key="{{ env('MIDTRANS_CLIENT_KEY') }}"></script> --}}
 
     {{-- Vite --}}
     @vite(['resources/css/app.css', 'resources/js/app.js'])
-    @fluxAppearance
+
 </head>
 
 <body class="font-sans antialiased">
@@ -47,7 +47,7 @@
             © {{ now()->year }} LDC Web Team · Tech Talk
         </div>
     </footer>
-    @fluxScripts
+
 </body>
 
 </html>
